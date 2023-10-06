@@ -15,8 +15,29 @@ Email: Personal: mudassir.inamdar05@gmail.com
 
 Interests: Solving different kinds of rubiks cubes, playing video games , reading novels , learning languages
 
-Special skills: I am good at learning new languages I am currently fluent at : 1)English 
-2) Hindi 3) French 4) Arabic and adapting to new environments , I stick with a problem for a long time and I don't give up on it 
+Special skills:
+
+ i)  I am good at learning new languages, I am currently fluent at : 
+
+ 1.English 
+
+2) Hindi 
+
+3) French
+
+ 4) Arabic 
+
+
+I am currently learning : 
+
+
+1. Kannada
+
+
+2.  Marathi
+  
+
+ ii) Adapting to new environments  
 
 Github: https://github.com/mudkletech
 
