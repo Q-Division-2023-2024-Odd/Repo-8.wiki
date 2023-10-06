@@ -1,9 +1,9 @@
 # My Biodata
 
  Image: 
-![Screenshot 2023-10-05 192949](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/70e1aebe-1178-4304-b59f-d9cc88f097f3)
 
 
+![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/222ae9fc-472e-4cd5-b6ef-73f9cd47ef39)
 
 Name : Mohammed Mudassir Inamdar
 
