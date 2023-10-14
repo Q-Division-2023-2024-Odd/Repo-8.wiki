@@ -48,28 +48,42 @@ LinkedIn :  https://www.linkedin.com/in/mohammed-mudassir-inamdar-755940214/
 
 
 
+
+
 Profile -
 
 
 Name - Sonu Vaishnavi
 
-Email: i) Personal : sonuvaishnavi39@gmail.com
+
+Image :    ![Screenshot 2023-10-14 174018](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/ce6865df-1c36-42ca-acad-d0bf8602a0f8)
+
+
+
+
+Email:  i) Personal : sonuvaishnavi39@gmail.com
+
 ii) College:  01fe23bci093@kletech.ac.in
 
 Interests : Solving Real world problems.
 
 Languages known :
+
+
 i) English
+
 ii) Hindi
+
 iii) Telugu
+
 iv) Kannada
 
 
-About - Hardworking,Enthusiast Learner.
+About - Hardworking  , Enthusiast Learner.
 
-Github : Sonuvaishnavi
+Github :     Sonuvaishnavi
 
-LinkedIn :https://www.linkedin.com/in/sonu-vaishnavi-2ba124288
+LinkedIn :   https://www.linkedin.com/in/sonu-vaishnavi-2ba124288
 
 
 
