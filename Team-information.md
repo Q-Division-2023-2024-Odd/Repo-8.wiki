@@ -69,26 +69,6 @@ LinkedIn :https://www.linkedin.com/in/sonu-vaishnavi-2ba124288
 
 
 
-01 IMAGE
-Screenshot 2023-10-14 161500
-
-02 NAME RAHUL KUDALAGI
-
-03 ADDRESS 270\A KADE ONI DEVANGPETH HUBBALLI
-
-04 E-MAIL ID [01fe23bcia090@kletech.ac.in](mailto:01fe23bcia090@kletech.ac.in)
-
-05 INTERESTS LISTENING MUSIC,DANCING,SINGING
-
-06 SPECIAL SKILLS TEAM WORK,RECITING TABLES,ACTIVE PARTICIPATION
-
-07 GITHUB https://avatars.githubusercontent.com/u/146193652?v=4
-
-08 LINKED IN [https://www.linkedin.com/in/rahul-kuda](https://www.linkedin.com/in/rahul-kudalagi-854404292)
-
-
-
-
 
 
 
