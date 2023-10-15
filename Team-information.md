@@ -84,9 +84,7 @@ II ) I am a hard worker and an Enthusiast learner.
 * Interests: LISTENING TO MUSIC,DANCING,SINGING
 
 * Special skills: I) TEAM WORK
-
                  II) RECITING TABLES
-
                 III)ACTIVE PARTICIPATION
 
 * Github: https://avatars.githubusercontent.com/u/146193652?v=4
