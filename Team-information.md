@@ -1,4 +1,4 @@
-### STUDENT 1:
+### STUDENT 1
 
 * Image
 ![Screenshot 2023-10-07 001509](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/66943653-542b-46c8-a346-2d849f921ea4)
@@ -48,7 +48,7 @@ II)  I stick to a  problem and don't give up on it
 
 
 
-### STUDENT 2:
+### STUDENT 2
 
 * Image :    ![Screenshot 2023-10-14 174018](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/ce6865df-1c36-42ca-acad-d0bf8602a0f8)
 
@@ -70,7 +70,7 @@ II ) I am a hard worker and an Enthusiast learner.
 * LinkedIn :   https://www.linkedin.com/in/sonu-vaishnavi-2ba124288
 
 
-### STUDENT 3: 
+### STUDENT 3
 
 * IMAGE	              
 ![Screenshot 2023-10-14 161500](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/6641e1ed-c0ca-4028-8897-ebd01a90b748)
