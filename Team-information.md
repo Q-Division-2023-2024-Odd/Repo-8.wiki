@@ -5,13 +5,17 @@ STUDENT 1:
 
 * Name : Mohammed Mudassir Inamdar
 * Address:  Karnataka , Hubballi , Vidyanagar , Siddeshwar Park, Royal comforts
-* Email: 1.   Personal  :  mudassir.inamdar05@gmail.com
-         2. College:  01fe23bci089@kletech.ac.in
+* Email: 1.>  Personal  :  mudassir.inamdar05@gmail.com
+         2. > College:  01fe23bci089@kletech.ac.in
 * Interests : Solving different rubik's cubes, playing video games, learning new languages, reading books.
 * Special skills : I learn languages very fast, I am currently fluent in English, Hindi, French and Arabic. I adapt to environments fast. I stick to a 
                    problem and don't give up on it  
 * Github : 
 * LinkedIn :  https://www.linkedin.com/in/mohammed-mudassir-inamdar-755940214/ 
+
+
+
+
 
 
 
