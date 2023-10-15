@@ -32,7 +32,7 @@ i) Kannada
 
 ii) Marathi
 
- II)   I adapt to environments fast.
+ III)   I adapt to environments fast.
 
 II)  I stick to a  problem and don't give up on it  
 
