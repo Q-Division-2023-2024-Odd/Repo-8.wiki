@@ -83,10 +83,8 @@ II ) I am a hard worker and an Enthusiast learner.
 
 * Interests: LISTENING TO MUSIC,DANCING,SINGING
 
-* Special skills:  TEAM WORK  <br>
-                   RECITING TABLES  `br`
-                   PARTICIPATION  `<br>`
-
+* Special skills:  TEAM WORK, RECITING TABLES, PARTCIPATION 
+                  
 * Github: https://avatars.githubusercontent.com/u/146193652?v=4
 
 * Linked In: https://www.linkedin.com/in/rahul-kudalagi-854404292
