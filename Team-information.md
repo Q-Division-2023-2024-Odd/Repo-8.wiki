@@ -70,17 +70,27 @@ II ) I am a hard worker and an Enthusiast learner.
 * LinkedIn :   https://www.linkedin.com/in/sonu-vaishnavi-2ba124288
 
 
-STUDENT 3:
+### STUDENT 3: 
 
 * IMAGE	              
 ![Screenshot 2023-10-14 161500](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/6641e1ed-c0ca-4028-8897-ebd01a90b748)
 
 * Name: RAHUL KUDALAGI
+
 * Address: 270\A KADE ONI DEVANGPETH HUBBALLI
+
 * Email Id: 01fe23bcia090@kletech.ac.in
-* Interests: LISTENING MUSIC,DANCING,SINGING
-* Special skills: TEAM WORK,RECITING TABLES,ACTIVE PARTICIPATION
+
+* Interests: LISTENING TO MUSIC,DANCING,SINGING
+
+* Special skills: I) TEAM WORK
+
+II) RECITING TABLES
+
+III)ACTIVE PARTICIPATION
+
 * Github: https://avatars.githubusercontent.com/u/146193652?v=4
+
 * Linked In: https://www.linkedin.com/in/rahul-kudalagi-854404292
 
 
