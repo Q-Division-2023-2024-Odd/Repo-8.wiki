@@ -4,12 +4,42 @@
 ![Screenshot 2023-10-07 001509](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/66943653-542b-46c8-a346-2d849f921ea4)
 
 * Name : Mohammed Mudassir Inamdar
+
 * Address:  Karnataka , Hubballi , Vidyanagar , Siddeshwar Park, Royal comforts
+
 * Email:  01fe23bci089@kletech.ac.in
-* Interests : Solving different rubik's cubes, playing video games, learning new languages, reading books.
-* Special skills : I learn languages very fast, I am currently fluent in English, Hindi, French and Arabic. I adapt to environments fast. I stick to a 
-                   problem and don't give up on it  
-* Github : 
+
+* Interests : Solving different rubik's cubes, 
+
+playing video games, 
+
+learning new languages, reading books.
+
+* Special skills : I)   I learn languages very fast, 
+
+I am currently fluent in : 
+i) English
+
+ii) Hindi
+
+ iii)French 
+
+iv)Arabic. 
+
+I am learning:
+
+i) Kannada
+
+ii) Marathi
+
+ II)   I adapt to environments fast.
+
+II)  I stick to a  problem and don't give up on it  
+
+
+* Github : mudkletech
+
+
 * LinkedIn :  https://www.linkedin.com/in/mohammed-mudassir-inamdar-755940214/ 
 
 
