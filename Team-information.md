@@ -22,9 +22,9 @@ STUDENT 2:
 
 * Image :    ![Screenshot 2023-10-14 174018](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/ce6865df-1c36-42ca-acad-d0bf8602a0f8)
 
-* Name - Sonu Vaishnavi
-* Email:  i) Personal : sonuvaishnavi39@gmail.com
-         ii) College:  01fe23bci093@kletech.ac.in
+* Name: Sonu Vaishnavi
+* Address:
+* Email: 01fe23bci093@kletech.ac.in
 * Interests : Solving Real world problems.
 * Special skills: I can speak English, Hindi, Kannada and Telugu fluently. I am a hard worker and an Enthusiast learner.
 * Github :     
