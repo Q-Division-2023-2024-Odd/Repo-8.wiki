@@ -13,7 +13,7 @@
 
 playing video games, 
 
-learning new languages, reading books.
+learning new languages,   reading books.
 
 * Special skills : I)   I learn languages very fast, 
 
@@ -37,7 +37,7 @@ ii) Marathi
 II)  I stick to a  problem and don't give up on it  
 
 
-* Github : mudkletech
+* Github : https://github.com/mudkletech
 
 
 * LinkedIn :  https://www.linkedin.com/in/mohammed-mudassir-inamdar-755940214/ 
@@ -53,11 +53,20 @@ II)  I stick to a  problem and don't give up on it
 * Image :    ![Screenshot 2023-10-14 174018](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/ce6865df-1c36-42ca-acad-d0bf8602a0f8)
 
 * Name: Sonu Vaishnavi
+
 * Address:
+
 * Email: 01fe23bci093@kletech.ac.in
+
 * Interests : Solving Real world problems.
-* Special skills: I can speak English, Hindi, Kannada and Telugu fluently. I am a hard worker and an Enthusiast learner.
-* Github :     
+
+* Special skills:
+I) I can speak English, Hindi, Kannada and Telugu fluently. 
+
+II ) I am a hard worker and an Enthusiast learner.
+
+* Github : https://github.com/Sonuvaishnavi
+     
 * LinkedIn :   https://www.linkedin.com/in/sonu-vaishnavi-2ba124288
 
 
