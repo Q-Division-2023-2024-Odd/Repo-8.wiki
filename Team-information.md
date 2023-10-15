@@ -85,9 +85,9 @@ II ) I am a hard worker and an Enthusiast learner.
 
 * Special skills: I) TEAM WORK
 
-II) RECITING TABLES
+                 II) RECITING TABLES
 
-III)ACTIVE PARTICIPATION
+                III)ACTIVE PARTICIPATION
 
 * Github: https://avatars.githubusercontent.com/u/146193652?v=4
 
