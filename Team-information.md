@@ -83,7 +83,7 @@ II ) I am a hard worker and an Enthusiast learner.
 
 * Interests: LISTENING TO MUSIC,DANCING,SINGING
 
-* Special skills:  TEAM WORK  `<br>`
+* Special skills:  TEAM WORK  <br>
                    RECITING TABLES  `br`
                    PARTICIPATION  `<br>`
 
