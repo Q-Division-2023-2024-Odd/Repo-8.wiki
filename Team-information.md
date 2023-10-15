@@ -1,4 +1,4 @@
-### STUDENT 1
+* ### STUDENT 1
 
 * Image
 ![Screenshot 2023-10-07 001509](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/66943653-542b-46c8-a346-2d849f921ea4)
@@ -83,9 +83,9 @@ II ) I am a hard worker and an Enthusiast learner.
 
 * Interests: LISTENING TO MUSIC,DANCING,SINGING
 
-* Special skills: I) TEAM WORK
-                 II) RECITING TABLES
-                III)ACTIVE PARTICIPATION
+* Special skills: 1.  TEAM WORK
+                  1.  RECITING TABLES
+                  1. ACTIVE PARTICIPATION
 
 * Github: https://avatars.githubusercontent.com/u/146193652?v=4
 
