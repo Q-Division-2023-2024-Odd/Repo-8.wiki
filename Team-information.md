@@ -1,17 +1,11 @@
-Name : Mohammed Mudassir Inamdar
-
 Image
 ![Screenshot 2023-10-07 001509](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/66943653-542b-46c8-a346-2d849f921ea4)
 
-
+Name : Mohammed Mudassir Inamdar
 Address:  Karnataka , Hubballi , Vidyanagar , Siddeshwar Park, Royal comforts
-
 Email: i)  Personal  :  mudassir.inamdar05@gmail.com
-
        ii) College:  01fe23bci089@kletech.ac.in
-
 Interests : Solving different rubik's cubes ,  playing video games ,  learning new languages ,  reading books .
-
 Special skills : I learn languages very fast , 
 
 1) I am currently fluent in : 
