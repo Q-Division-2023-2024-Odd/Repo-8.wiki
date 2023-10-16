@@ -82,28 +82,23 @@ II ) I am a hard worker and an Enthusiast learner.
 ![Screenshot 2023-10-14 161500](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/6641e1ed-c0ca-4028-8897-ebd01a90b748)
 
 * Name: Rahul Kudalagi
-
 * Address: 270\A, Kade Oni Devangpeth, Hubballi
-
 * Email Id: 01fe23bcia090@kletech.ac.in
-
 * Interests: Listening to music, Dancing, Singing
-
 * Special skills: Team work, Reciting tables, Participation
-                  
 * Github: https://avatars.githubusercontent.com/u/146193652?v=4
-
 * Linked In: https://www.linkedin.com/in/rahul-kudalagi-854404292
 
 
 ## STUDENT 4
 * Image: 
+
 * Name: Simran Kalkeri
 * Address: Lakmanahalli, Dharwad
 * Email: 01fe23bci087@kletech.ac.in
 * Interests: Reading novels, Sketching
 * Special Skills: Sketching, writing 
-* Github: 
+* Github: https://github.com/01fe23bci087
 * LinkedIn: 
 
 
