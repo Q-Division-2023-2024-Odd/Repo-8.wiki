@@ -92,12 +92,11 @@ II ) I am a hard worker and an Enthusiast learner.
 
 ## STUDENT 4
 * Image: 
-
-***
 * Name: Simran Kalkeri
 * Address: Lakmanahalli, Dharwad
 * Email: 01fe23bci087@kletech.ac.in
-* Interests: Reading novels, Sketching
+* Interests: Reading novels,
+             Sketching
 * Special Skills: Sketching, writing 
 * Github: https://github.com/01fe23bci087
 * LinkedIn: 
