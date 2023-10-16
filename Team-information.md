@@ -10,6 +10,7 @@
 * Email:  01fe23bci089@kletech.ac.in
 
 * Interests :
+
  Solving different rubik's cubes, 
 
 playing video games, 
