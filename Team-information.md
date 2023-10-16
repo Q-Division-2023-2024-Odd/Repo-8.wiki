@@ -9,13 +9,18 @@
 
 * Email:  01fe23bci089@kletech.ac.in
 
-* Interests : Solving different rubik's cubes, 
+* Interests :
+ Solving different rubik's cubes, 
 
 playing video games, 
 
-learning new languages,   reading books.
+learning new languages,   
 
-* Special skills : I)   I learn languages very fast, 
+reading books.
+
+* Special skills :
+
+ I)   I learn languages very fast, 
 
 I am currently fluent in : 
 i) English
