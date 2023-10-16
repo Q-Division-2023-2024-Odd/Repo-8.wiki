@@ -91,9 +91,9 @@ II ) I am a hard worker and an Enthusiast learner.
 
 
 ## STUDENT 4
-* Image: ![]("C:\Users\ASUS\Downloads\WhatsApp Image 2023-04-21 at 16.15.41.jpeg")(https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/66943653-542b-46c8-a346-2d849f921ea4)
+* Image: 
 
-
+***
 * Name: Simran Kalkeri
 * Address: Lakmanahalli, Dharwad
 * Email: 01fe23bci087@kletech.ac.in
