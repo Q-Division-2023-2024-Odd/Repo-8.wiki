@@ -15,7 +15,7 @@ Sl.No | Functions
 9 |harmless , toddler friendly
 10|product restoration after hard use
 
-#  FUNCTIONAL TREE 
+#  FUNCTION TREE 
 
 
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/deab9898-2d8a-4fd3-9e12-ff106ee690b6)
