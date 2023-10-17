@@ -20,10 +20,6 @@ Sl.No | Functions
 
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/deab9898-2d8a-4fd3-9e12-ff106ee690b6)
 
-# FUNCTIONAL CLUSTERING:
-
-
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/b1a6fcd5-46a5-4137-94e9-c92c43d7e1db)
 
 
 # Sub systems identified:
