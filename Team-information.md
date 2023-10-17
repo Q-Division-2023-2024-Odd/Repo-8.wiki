@@ -96,9 +96,22 @@ II ) I am a hard worker and an Enthusiast learner.
 * Address: Lakmanahalli, Dharwad
 * Email: 01fe23bci087@kletech.ac.in
 * Interests: Reading novels, Sketching
-* Special Skills: Sketching, Writing 
+* Special ## STUDENT 4
+Skills: Sketching, Writing 
 * Github: https://github.com/01fe23bci087
 * LinkedIn: 
+
+## STUDENT 5
+* Image: 
+* Name: krupa angadi
+* Address: vivekanand nagar 1 st cross , gokak
+* Email: 01fe23bec278@kletech.ac.in
+* Interests: dancing,singing,reading books
+
+*Skills: painting
+* Github: https://github.com/01fe23bec278
+* LinkedIn: 
+
 
 
 
