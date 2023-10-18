@@ -107,7 +107,7 @@ Skills: Sketching, Writing
 * Email: 01fe23bec278@kletech.ac.in
 * Interests: dancing,singing,reading books
 
-*Skills: painting
+* Skills: painting
 * Github: https://github.com/01fe23bec278
 * LinkedIn: 
 
