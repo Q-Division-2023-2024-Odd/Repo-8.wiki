@@ -2,18 +2,55 @@
 
 ### 3.1 Question and answer:
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/baae8dc4-7480-4fe0-8575-20b954af993e)
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | Questions | Answers | Objective/ Functions /constraint |  
+-- | -- | -- | -- | --
+1 | Should it be automated? | Yes it should be automated. | Objective |  
+2 | What should be its size? | .1ft*1ft | Constraint |  
+3 | What should be the cost of toy? | Toy should be designed under 4000 rupees | Constraint |  
+4 | Should it move its wings and head? | Yes  it should move its wings and head. | Function |  
+5 | Should it be wireless? | Yes it should be wireless | Objective |  
+6 | Should it have a voice assistant? | Yes it  should have voice assistant | Function |  
+7 | What should be its color? | Black | Constraint |  
+8 | What should be its weight? | Toy should weigh under 1 kg | Constraint |  
+9 | Should it work on battery? | Yes  it should work on battery. | Objective |  
+10 | What should be its durability? | It should last for 2- 3 years | Constraint |  
+11 | Should it be easy to use? | Yes it should be easy to use | Objective |  
+12 | Should it be an user friendly? | Yes it  Should ibe an user friendly. | Objective |  
+13 | Should it produce sounds? | Yes it should make sounds. | Function |  
+14 | Should it have a camera? | Yes it should have camere | Objective |  
+15 | Should it be aethestically pleasing? | Yes it should be good looking | Objective |  
+16 | Should it have motion sensors? | Yes it should have motion sensors | Function |  
+  
+<!--EndFragment-->
+</body>
+</html>
 
 ### 3.2 Basic survey and requirements:
 
 
 
 
-![Screenshot 2023-10-17 103344](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/02ef0d60-1141-44a4-ace6-0a5e02577196)
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+SN | OBSERVATION FROM SURVEY |   | REQUIREMENTS |   |   |  
+-- | -- | -- | -- | -- | -- | --
+1 | WEIGHT OF MACHINE |   | IT SHOULD BE EASY TO CARRY AND TRANSPORTABLE |   |   |  
+2 | NUMBER OF OPERATIONS |   | THE MACHINE SHOULD WORK FINE FOR ATLEAST 8-10 ATTEMPTS |   |   |  
+3 | COST |   | MACHINE SHOULD BE BUILT WITH BUDGET UNDER 4000 |   |   |  
+4 | NO OF TIMES WINGS MOVE |   | 10 TIMES PER MIN |   |   |  
+5 | MATERIALS TO BE USED |   | IT SHOULD BE NON TOXIC AND LIGHT WEIGHT |   |   |  
 
-
+<!--EndFragment-->
+</body>
+</html>
 
 
 ### 3.3  Identifying client's objectives :
@@ -25,9 +62,23 @@
 
 
 
-![Screenshot 2023-10-17 103535](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/197defe6-2c0f-4f68-bb0c-cde0bf3863c4)
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+  |   |   |  
+-- | -- | -- | --
+SN | OBJECTIVES |   |  
+1 | MACHINE SHOULD BE AUTOMATIC |   |  
+2 | MACHINE SHOULD BE PORTABLE |   |  
+3 | MACHINE SHOULD BE USER FRIENDLY |   |  
+4 | MACHINE SHOULD BE WORKING ON BATTERY |   |  
+5 | MACHINE SHOULD HAVE CAMERA |   |  
+6 | MACHINESHOULD BE AESTHTICALLY PLEASING |   |  
 
+<!--EndFragment-->
+</body>
+</html>
 
 ### Problem definition version 1.1:
 
@@ -38,48 +89,49 @@
 
 ### 3.4   Identify constraints:
 
-01	Machine should be less weighted.
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-02	Dimensions 2 sq ft
+SN | CONSTRAINTS |   |   |  
+-- | -- | -- | -- | --
+1 | MACHINE SHOULD WEIGH UNDER 1KG |   |   |  
+2 | MACHINE SHOULD HAVE DIMENSION 1 SQUARE FEET |   |   |  
+3 | MACHINE COLOR IS BLBACK |   |   |  
+4 | MACHINE SHOULD LAST  FOR 2-3 YEARS |   |   |  
+5 | MACHINE SHOULD BE MADE OF NON TOXIC MATERIAL |   |   |  
+6 | MACHINE SHOUOLD COST WITHIN 4000 |   |   |  
 
-03	color is black
-
-04       weight is under 400g-600g
-	
-05	Machine should be durable for 2 to 3 years..
-
-06	It must be made up of non-toxic material.
-
-07	Cost of the machine should be within Rs-4000
-
-
-
+<!--EndFragment-->
+</body>
+</html>
 
 ### Problem definition version 1.2:
 
 
 
- Our prototype is an automated dragon which can move its wings as well as its head. It can be controlled or operated by bluetooth and has a voice assistant. It produces sounds like roaring. It also has in built motion sensors to detect objects or so.
-
 
 ### 3.5 Establish functions:
 
 
-Functions
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-01	Moving wings and head
+SN | FUNCTIONS |   |  
+-- | -- | -- | --
+1 | MOVING WINGS AND HEAD |   |  
+2 | PRODUCING SOUNDS |   |  
+3 | SHOULD REACT TO THE INSTRUCTIIONS |   |  
+4 | ABLE TO EMIT LIGHT FROM EYE |   |  
+5 | ROTATING LEGS |   |  
 
-02      It should have a voice assistant
-
-03      It should have a motion sensor
-
-04      It should produce sounds.
-
+<!--EndFragment-->
+</body>
+</html>
 
 ### Problem definition 1.3 
 
-
-Our prototype, an automated dragon, is specifically designed for the younger audience. It is cost efficient. It can roar and make sounds. It can move its wings as well as its head. As it is for the kids, it is user friendly and easy to use. It is purely made for entertainment purpose of the younger generation.
 
 
 
