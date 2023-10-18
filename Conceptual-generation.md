@@ -1,3 +1,5 @@
+###  4.1 ESTABLISHING FUNCTIONS
+
 <html>
 <body>
 <!--StartFragment-->
@@ -15,96 +17,77 @@ Sl.No | Functions
 9 |harmless , toddler friendly
 10|product restoration after hard use
 
-#  FUNCTION TREE 
+#
 
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/deab9898-2d8a-4fd3-9e12-ff106ee690b6)
+### 4.2 FUNCTION TREE 
 
 
 
-# Sub systems identified:
 
-1. Moving of head
+### 4.3 MORPHOLOGICAL CHART
 
-2.Moving of mouth
 
-3.Control by phone
 
-4.Installation  of lights in the eyes of the toy 
 
-5.strong adhesion of components 
 
-6.Moving wings
 
 
 
-# Morphological chart :
- 
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/2084c5eb-0e0f-4d63-a03c-6af878c75b55)
 
 
 
 
+### Generated concepts
 
-# Concept generation
+## Design 1 : 
 
-## Concept 1 : 
 
 
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/c2bd3ade-c2c9-42db-a6aa-bd9ea497e634)
 
 
+## Design 2 : 
 
-## Concept 2 : 
 
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/c393f1f9-41f2-4494-b5f8-4cebed0aa398)
 
 
 
+## Design 3:
 
 
 
 
 
+## Design 4 : 
 
-## Concept 3:
 
 
+## Design 5:
 
 
 
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/ee26b85d-cf11-4cc5-b6e8-d455a027b81d)
 
+### 5 CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
 
+### PUGH CHART
 
 
+# 5.1 JUSTIFICATIONS FOR SCORE GIVEN
 
+# 5.2 SELECTED DESIGN
 
+# 5.3 PRODUCT ARCHITECTURE
 
+# 5.4 FUNCTION CLUSTERING
 
-## Concept 4 : 
+# 5.5 INTERACTION BETWEEN SYSTEMS
 
 
 
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/f8c6a1f4-a5c7-40d9-90f5-ee72888ed13a)
-
-
-
-
-
-## Concept 5:
-
-
-
-
-
-
-
-![Screenshot 2023-10-17 101344](https://github.com/Q-Division-2023-2024-Odd/Repo-8/assets/146108414/fdf02421-541f-483a-bbad-13fa0d93aa00)
 
 
 
