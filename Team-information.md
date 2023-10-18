@@ -60,8 +60,7 @@ II)  I stick to a  problem and don't give up on it
 
 * Name: Sonu Vaishnavi
 
-* Address:
-
+* Address:Sindanur taluk, Raichur
 * Email: 01fe23bci093@kletech.ac.in
 
 * Interests : Solving Real world problems.
