@@ -95,8 +95,7 @@ II ) I am a hard worker and an Enthusiast learner.
 * Address: Lakmanahalli, Dharwad
 * Email: 01fe23bci087@kletech.ac.in
 * Interests: Reading novels, Sketching
-* Special ## STUDENT 4
-Skills: Sketching, Writing 
+* Special Skills: Sketching, Writing 
 * Github: https://github.com/01fe23bci087
 * LinkedIn: 
 
