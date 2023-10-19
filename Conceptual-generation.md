@@ -1,4 +1,4 @@
-## 4.1 ESTABLISHING FUNCTIONS
+## 4.1 Establishing Functions
 
 <html>
 <body>
@@ -20,12 +20,12 @@ Sl.No | Functions
 #
 
 
-## 4.2 FUNCTION TREE 
+## 4.2 Function Tree 
 
 
 
 
-## 4.3 MORPHOLOGICAL CHART
+## 4.3 Morphological Chart
 
 
 
@@ -71,20 +71,19 @@ Sl.No | Functions
 
 
 
-## 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+### 5. Concept Evaluation and Product Architecture
 
-### PUGH CHART
+## Pugh Chart
 
+# 5.1 Justification for Score Given
 
-# 5.1 JUSTIFICATIONS FOR SCORE GIVEN
+# 5.2 Selected Design
 
-# 5.2 SELECTED DESIGN
+# 5.3 Product Architecture
 
-# 5.3 PRODUCT ARCHITECTURE
+# 5.4 Function Clustering
 
-# 5.4 FUNCTION CLUSTERING
-
-# 5.5 INTERACTION BETWEEN SYSTEMS
+# 5.5 Interaction Between Systems
 
 
 
