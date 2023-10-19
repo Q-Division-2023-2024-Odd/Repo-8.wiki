@@ -1,4 +1,4 @@
-###  4.1 ESTABLISHING FUNCTIONS
+## 4.1 ESTABLISHING FUNCTIONS
 
 <html>
 <body>
@@ -20,17 +20,12 @@ Sl.No | Functions
 #
 
 
-### 4.2 FUNCTION TREE 
+## 4.2 FUNCTION TREE 
 
 
 
 
-### 4.3 MORPHOLOGICAL CHART
-
-
-
-
-
+## 4.3 MORPHOLOGICAL CHART
 
 
 
@@ -39,39 +34,44 @@ Sl.No | Functions
 
 
 
-### Generated concepts
-
-## Design 1 : 
 
 
 
 
 
+## Generated concepts
 
-## Design 2 : 
+### Design 1 : 
 
 
 
 
 
 
-## Design 3:
+### Design 2 : 
 
 
 
 
 
-## Design 4 : 
 
-
-
-## Design 5:
+### Design 3:
 
 
 
 
 
-### 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
+### Design 4 : 
+
+
+
+### Design 5:
+
+
+
+
+
+## 5. CONCEPT EVALUATION AND PRODUCT ARCHITECTURE
 
 ### PUGH CHART
 
