@@ -71,19 +71,6 @@ Sl.No | Functions
 
 
 
-## 5. Concept Evaluation and Product Architecture
-
-## Pugh Chart
-
-### 5.1 Justification for Score Given
-
-### 5.2 Selected Design
-
-### 5.3 Product Architecture
-
-### 5.4 Function Clustering
-
-### 5.5 Interaction Between Systems
 
 
 
