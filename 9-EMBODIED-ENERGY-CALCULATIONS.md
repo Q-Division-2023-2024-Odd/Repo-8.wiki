@@ -16,7 +16,7 @@ NUTS AND BOLTS | -- | -- | -- | -- | 0.005 | 4 | -- | 0.02 |   | 153 | 3.06
 <!--EndFragment-->
 </body>
 </html>
-
+TOTAL EMBOIDED ENERGY = 171.5682 MJ
 
 # EMBODIED ENERGY FOR THE ALTERNATIVE MATERIALS CAN BE USED IN PROTOTYPE
 
@@ -34,3 +34,4 @@ WOOD STICK | 10
 <!--EndFragment-->
 </body>
 </html>
+TOTAL EMBOIDED ENERGY = 51 MJ
